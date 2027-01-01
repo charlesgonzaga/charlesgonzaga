@@ -4,7 +4,11 @@
 
 # Olá, eu sou Charles Gonzaga 👋
 
-Software Engineer | AI P&D <br>Expert in Multi-Agent Systems & LLMOps <br>Software Architect
+Software Engineer | Software Architect <br> .NET C#, Python & Node.js <br> AI R&D, Multi-Agent, RAG, MCP & LLMOps
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=charlesgonzaga&theme=github-dark-blue&hide_border=true&locale=pt_BR&card_width=450)](https://git.io/streak-stats)
+
+<br>
 
 ## 🚀 Especialidades
 
@@ -25,8 +29,6 @@ Software Engineer | AI P&D <br>Expert in Multi-Agent Systems & LLMOps <br>Softwa
 - Docker
 - GitHub Actions,  GCP (Google Cloud Platform), Azure Devops
 
-
-
 ## 🏗️ Arquitetura e Engenharia
 
 - Clean Architecture
@@ -37,9 +39,8 @@ Software Engineer | AI P&D <br>Expert in Multi-Agent Systems & LLMOps <br>Softwa
 - Microsserviços
 - Padrões de Projeto (GoF)
 
-
 ## 🌎 Quer me conhecer melhor?
 
-- Site: https://charlesgonzaga.github.io
-- LinkedIn: https://www.linkedin.com/in/charlesgonzaga
-- Medium: https://charlesgonzaga.medium.com/
+[![Website](https://img.shields.io/badge/Website-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://charlesgonzaga.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charlesgonzaga)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://charlesgonzaga.medium.com/)
